@@ -1,4 +1,4 @@
-* Item - Quantity
+Item - Quantity
 * HiLetgo Recording Module - 1
 * 10K Ohm Resistor - 1
 * 1K Ohm Resistor - 1
