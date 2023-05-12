@@ -1,0 +1,1 @@
+Be sure that the Tile switch and buttons are in the interrupt pins of the Arduino. For the Arduino UNO the interrupt pins are pins 2 and 3. The 1K Ohm resistor is to be connected between the power of the tilt switch and the 10K Ohm resistor is used for the button. The HiLetgo Module doesn't come with the wires connected to the speaker so they will need to be soldered.
